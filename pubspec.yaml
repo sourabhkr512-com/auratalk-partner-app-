@@ -1,0 +1,44 @@
+name: auratalk
+description: Auratalk Partner Onboarding App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  google_fonts: ^8.0.2
+  pin_code_fields: ^9.1.0
+  smooth_page_indicator: ^2.0.1
+  lottie: ^3.3.2
+  shared_preferences: ^2.5.4
+  image_picker: ^1.2.1
+  country_code_picker: ^3.4.1
+  flutter_animate: ^4.5.2
+  percent_indicator: ^4.2.5
+  timeline_tile: ^2.0.0
+  cached_network_image: ^3.4.1
+  flutter_svg: ^2.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
